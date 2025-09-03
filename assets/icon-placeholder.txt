@@ -1,0 +1,10 @@
+Este archivo es un placeholder para el ícono PNG.
+Para compilar la aplicación Android, necesitas:
+1. Convertir assets/icon.svg a PNG de 1024x1024 píxeles
+2. Renombrar el archivo PNG como icon.png
+3. Colocarlo en la carpeta assets/
+
+Puedes usar herramientas online como:
+- https://convertio.co/svg-png/
+- https://cloudconvert.com/svg-to-png/
+- O usar ImageMagick: convert icon.svg -resize 1024x1024 icon.png
